@@ -1,0 +1,37 @@
+RESULTADOS CALCULADOS SOBRE OS CSVs FICTÍCIOS INCLUÍDOS.
+Não são capturas do PostgreSQL. Execute as consultas no DBeaver para obter os prints solicitados.
+
+1. Faturamento por mês e ano
+ ano  mes  receita
+2026    4   4310.0
+2026    6     80.0
+2026    7   1440.0
+2026    8   1300.0
+2026    9   4150.0
+2026   10   2280.0
+2026   11    690.0
+
+2. Top 5 produtos
+  produto  unidades  receita
+Luminária         6    720.0
+    Mouse         6    480.0
+  Teclado         5    750.0
+  Cadeira         4   2600.0
+     Mesa         3   2700.0
+
+3. Média por cidade
+              cidade  media_gasto_por_cliente  clientes_elegiveis
+            ANÁPOLIS                   2040.0                   1
+APARECIDA DE GOIANIA                   1750.0                   1
+             GOIANIA                   5340.0                   1
+             GOIÂNIA                   2560.0                   2
+
+4. Maior crescimento trimestral
+categoria  anterior  atual  crescimento_absoluto  crescimento_percentual
+     Casa       0.0  720.0                 720.0                     NaN
+
+5. Clientes sem compras
+         nome              email
+Fernanda Melo fernanda@email.com
+Gabriel Costa  gabriel@email.com
+

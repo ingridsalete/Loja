@@ -1,0 +1,7 @@
+produto_id,nome,categoria,preco
+101,Notebook,Eletrônicos,"3500,00"
+102,Mouse,Eletrônicos,"80,00"
+103,Cadeira,Móveis,"650,00"
+104,Mesa,Móveis,"900,00"
+105,Teclado,Eletrônicos,"150,00"
+106,Luminária,Casa,"120,00"
