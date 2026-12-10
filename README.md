@@ -108,12 +108,6 @@ psql -U postgres -d lojatudo -f sql/02_etl.sql
 psql -U postgres -d lojatudo -f sql/03_consultas_negocio.sql
 ```
 
-> **No DBeaver:** execute o primeiro script, importe os quatro CSVs para as tabelas correspondentes do schema `staging` e rode o segundo script a partir de `BEGIN;`. O comando `\copy` funciona no `psql`, não diretamente no editor SQL do DBeaver.
-
-> **Segurança:** altere as senhas de exemplo definidas em `01_estrutura_seguranca.sql` antes de executar o script em um ambiente real. Nunca publique credenciais pessoais.
-
-## 🧪 Base de demonstração e resultados
-
 Os arquivos CSV do repositório constituem uma **base fictícia de demonstração**, criada para permitir o desenvolvimento e a reprodução das consultas, já que a atividade não disponibilizou uma base original.
 
 O arquivo [`resultados/resultados_exemplo.txt`](resultados/resultados_exemplo.txt) apresenta resultados calculados a partir dessa base. Para documentar a execução efetiva no PostgreSQL, as consultas podem ser executadas no DBeaver e registradas em capturas de tela.
